@@ -25,8 +25,9 @@ Bind9
 
 1. Définition du schéma du réseaux ainsi que des adresses IPs de chaques machines présentes sur le réseaux
 2. Installation de Bind9
-3. Modifier les fichiers de configuration afin qu'il écoute sur la bonne interface
-4. Créer un fichier de zone 
+3. Mise en place des délégations ovh
+4. Modifier les fichiers de configuration afin qu'il écoute sur la bonne interface
+5. Créer un fichier de zone 
 
 # Configuration
 La configuration du serveur DNS est divisé en 3 dossiers :
