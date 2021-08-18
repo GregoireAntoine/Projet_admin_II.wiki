@@ -40,6 +40,31 @@ Les fonctionnalités fonctionnelles :
 * Mise en place des adresses : `contact@woodytoys.domaineprojetadmin.ovh`,`b2b@woodytoys.domaineprojetadmin.ovh` et `admin@woodytoys.domaineprojetadmin.ovh`
 * 
 # Documentation
+ /  
+└── mail  
+    ├── mailserver.env
+Dans le fichier mailserver.env, nous trouvons tous ce qu'il faut afin de parammetrer au mieux notre serveur mail. De plus, au vu de la quantité importante de commentaire dans ce fichier il est aisé de comprendre comment celui-ci fonctionne.
+
+### Procédure pour mettre à jour le(s) logiciel(s) serveur
+` sudo apt-get update`
+### Procédure en cas d'ajout d'un nouvel utilisateur
+`./setup.sh email add <EMAIL ADDRESS> [<PASSWORD>]`
+### Procédure en cas de départ d'un employé
+`./setup.sh email del [ OPTIONS... ] <EMAIL ADDRESS> [ <EMAIL ADDRESS>... ]` 
+### Procédure en cas d'ajout d'une nouvelle page web
+None
+
+## Troubleshooting
+En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+* Regarder en console l'erreur donné. 
+* Vérifier le port pour le courrier entrant et sortant
+* Vérifier la méthode de chiffrement pour le courrier entrant et sortant
+* Vérifier que vous êtes bien en IMAP
+
+### Erreur fréquentes
+Tape de la mauvaise commande lorsque je veux rajouter un utilisateur.
+Je ne suis pas dans le répertoire du projet sur le vps.
+Les courriers recu de ces adresses se trouvent dans les spams
 
 # Sécurité
 
