@@ -50,3 +50,13 @@ Commande : `sudo apt-get install apache2`
 * Démmarer : `sudo systemctl start apache2`
 * Arrêter : `sudo systemctl stop apache2`
 * Recharger : `sudo service apache2 reload`
+
+
+# Configuration 
+
+* le fichier woodytoys.domaoneprojetadmin.conf contient la configuration virtualhost du chaque site html.
+* le fichier b2b.woodytoys.domaoneprojetadmin.conf contient la configuration virtualhost du chaque site php.
+* le fichier default-ssl.conf contient la configuration de Apache.
+* le fichier index.html contient le html du site www.
+* le fichier index.php contient le html et le php du site b2b.
+* La base de donnée est configuré dans l'intranet.
