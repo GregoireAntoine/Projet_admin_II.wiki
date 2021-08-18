@@ -31,4 +31,9 @@ Postfix :
 2.Configurer le serveur
 3. Créer les mails pour chaque personne.
 
+# Configuration
+
+# Documentation
+
+# Sécurité
 
