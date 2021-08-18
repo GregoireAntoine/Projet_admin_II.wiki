@@ -1,4 +1,5 @@
-# Besoins Techniques
+#Analyse
+## Besoins Techniques
 L'entreprise WoodyToys voudrait avoir accès à une adresse mail pour chacun de ses employés(nom.prenom@woodytoys.be), une pour la secrétaire(contact@woodytoys.be) et une redirigée vers les commerciaux(b2b@woodytoys.be). Cette adresse mail sera accessible à l'intérieur comme à l'extérieur du réseau de l'entreprise.
 
 il faut donc : 
@@ -6,7 +7,7 @@ il faut donc :
 * un server SMTP
 * Configurer le SOA externe 
 
-# Solutions possibles 
+## Solutions possibles 
  
 Postfix : un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail.
 
@@ -19,13 +20,13 @@ Apache James : alias Java Apache Mail Enterprise Server ou une variante de celui
 |  Avantages| Orientation sécurité, Facile à configurer, Vitesse de mise en file d'attente élevée  | Portabilité, Flexibilité, Configurabilité | Peu tout faire| Support technique en ligne, Gratuit au début  |
 | Inconvénients  | Personnalisation presque impossible de par sa complexité | Peu de sécurité, est sur le point de mourir |Payant si on veut allez plus loin|
 | Documentation | Excellente| Bonne et complète| Excellente|
-#solutions choisies 
+## solutions choisies 
 
 Postfix : 
  * Documentation accessible 
  * Grande sécurité
 
-# Etapes de configuration
+## Etapes de configuration
 1. Installer Postfix
 2.Configurer le serveur
 3. Créer les mails pour chaque personne.
