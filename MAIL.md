@@ -27,9 +27,8 @@ Postfix :
  * Grande sécurité
 
 ## Etapes de configuration
-1. Installer Postfix
-2. Configurer le serveur
-3. Créer les mails pour chaque personne.
+1. Charger et installer l'image docker `mailserver/docker-mailserver:edge`
+
 
 # Configuration
 
