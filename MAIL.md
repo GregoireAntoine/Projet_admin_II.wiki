@@ -28,7 +28,7 @@ Postfix :
 
 ## Etapes de configuration
 1. Installer Postfix
-2.Configurer le serveur
+2. Configurer le serveur
 3. Créer les mails pour chaque personne.
 
 # Configuration
