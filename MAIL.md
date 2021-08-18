@@ -3,7 +3,7 @@
 L'entreprise WoodyToys voudrait avoir accès à une adresse mail pour chacun de ses employés(nom.prenom@woodytoys.be), une pour la secrétaire(contact@woodytoys.be) et une redirigée vers les commerciaux(b2b@woodytoys.be). Cette adresse mail sera accessible à l'intérieur comme à l'extérieur du réseau de l'entreprise.
 
 il faut donc : 
-* POP ou IMAP
+* du POP ou de L'IMAP
 * un server SMTP
 * Configurer le SOA externe 
 
@@ -25,13 +25,20 @@ Apache James : alias Java Apache Mail Enterprise Server ou une variante de celui
 Postfix : 
  * Documentation accessible 
  * Grande sécurité
+ * logiciel libre 
+ * supporte ipv6 dans sa dernière version
+ * Peut faire pop/IMAP avec dovecot 
 
 ## Etapes de configuration
 1. Charger et installer l'image docker `mailserver/docker-mailserver:edge`
-
+2. Mettre à jour le fichier docker-compose.yml
+3. mettre à jour le fichier db.woodytoys.domaineprojetadmin.ovh
 
 # Configuration
-
+Les fonctionnalités fonctionnelles : 
+* Les fonctionnalités de base sont installés avec l'image docker.
+* Mise en place des adresses : `contact@woodytoys.domaineprojetadmin.ovh`,`b2b@woodytoys.domaineprojetadmin.ovh` et `admin@woodytoys.domaineprojetadmin.ovh`
+* 
 # Documentation
 
 # Sécurité
