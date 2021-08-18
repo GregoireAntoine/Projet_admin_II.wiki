@@ -98,10 +98,16 @@ projet_admin_ii/
 * `internal/named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
 
 
+***
+
+
 * `public/zones/db.woodytoys.internal` : c'est le fichier de zone du SOA externe.
 * `public/named.conf` : reprends les fichiers `public/named.conf.local` et  `public/named.conf.options`
 * `public/named.conf.local` : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
 * `public/named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
+
+
+***
 
 
 * `resolver/named.conf.default_zones` : c'est le fichier de zone du SOA interne.
