@@ -17,3 +17,10 @@ Bind9
 * On dispose de d'un SOA ou d'un resolveur DNS.
 * Stable.
 * Mature.
+* plus de documentation disponible que pour PowerDNS
+
+
+## Chronologie de la configuration du DNS
+
+1. Définition du schéma du réseaux ainsi que des adresses IPs de chaques machines présentes sur le réseaux
+2. Installation de Bind
