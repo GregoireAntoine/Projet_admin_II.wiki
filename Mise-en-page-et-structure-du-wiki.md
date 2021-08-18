@@ -4,8 +4,8 @@ Les titres des pages concis. Si il y a du code dans une page wiki, elle se trouv
 
 Structure
 
-Info annexes
-DNS
-Web
-Mail
-VoIP
+* Info annexes
+* DNS
+* Web
+* Mail
+* VoIP
