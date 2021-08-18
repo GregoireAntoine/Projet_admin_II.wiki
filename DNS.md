@@ -138,6 +138,8 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 ### Erreurs fréquentes 
 * oubli du point après les noms dans les fichiers db. ...
 * Mauvaise adresse ip renseignée dans les fichiers db. ...
+
+
 # Sécurité
 
-
+Mettre en place dnssec dans les fichiers `named.conf.options` contenus dans les dossiers public, internal et zones
