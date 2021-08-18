@@ -33,6 +33,8 @@ Nginx : NGINX Open Source ou NGINX est un logiciel libre de serveur Web ainsi qu
 * Facilité de pousser son utilisation 
 
 ##Configuration
+
 ###installer apache2
-Image docker : 'FROM httpd:2.4'
-Commande : 'sudo apt-get install apache2'
+
+Image docker : `FROM httpd:2.4`
+Commande : `sudo apt-get install apache2`
