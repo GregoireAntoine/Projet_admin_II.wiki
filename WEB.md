@@ -1,5 +1,5 @@
-# WEB
-## Analyse
+# Analyse
+
 
 La société Woodytoys souhaite avoir un site vitrine sur l'adresse www.woodytoys.be visitable par tout le monde. Mais aussi un site connecté avec une base de donnée pour ces clients. Celui-ci sera accessible sur l'adresse b2b.woodytoys.be.
 
