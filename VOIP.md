@@ -45,6 +45,7 @@ Chaque groupe/departements est séparés et a donc des numéro différents. Comm
 
 
 |Position|Type|adresse|Boite vocale|
+| ------------- | ------------- | ------------- | ------------- | 
 |Directeur |fixe|200|20099|
 |Secrétaire|softphone|201|20199|
 |Hangar|fixe|400|40099|
