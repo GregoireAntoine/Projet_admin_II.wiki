@@ -77,19 +77,38 @@ projet_admin_ii/
                        | _ db.woodytoys.internal
                 | _ named.conf
                 | _ named.conf.local
-                | _ named.conf.option
+                | _ named.conf.options
         | _ public /
                 | _ zones/
                        | _ db.woodytoys.domaineprojetadmin.ovh
                 | _ named.conf
                 | _ named.conf.local
-                | _ named.conf.option
+                | _ named.conf.options
         
         | _ resolver /
                 | _ named.conf
-                | _ named.conf.default
+                | _ named.conf.default_zones
                 | _ named.conf.local
-                | _ named.conf.option
+                | _ named.conf.options
+
+### Explication fichiers
+* `internal/zones/db.woodytoys.internal` : c'est le fichier de zone du SOA interne.
+* `internal/named.conf` : reprends les fichiers `internal/named.conf.local` et  `internal/named.conf.options`
+* `internal/named.conf.local` : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
+* `internal/named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
+
+
+* `public/zones/db.woodytoys.internal` : c'est le fichier de zone du SOA externe.
+* `public/named.conf` : reprends les fichiers `public/named.conf.local` et  `public/named.conf.options`
+* `public/named.conf.local` : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
+* `public/named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
+
+
+* `resolver/named.conf.default_zones` : c'est le fichier de zone du SOA interne.
+* `resolver/named.conf` : reprends les fichiers `internal/named.conf.local` et  `internal/named.conf.options`
+* `resolver/named.conf.local` : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
+* `resolver/named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
+
 
 # Sécurité
 
