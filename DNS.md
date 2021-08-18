@@ -28,3 +28,8 @@ Bind9
 3. Modifier les fichiers de configuration afin qu'il écoute sur la bonne interface
 4. Créer un fichier de zone 
 
+# Configuration
+# Documentation
+# Sécurité
+
+
