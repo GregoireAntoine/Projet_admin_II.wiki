@@ -8,3 +8,12 @@ Le client demande à ce que ses clients et ses partenaires puissent accéder aux
 | Unbound | Gratuit  | DNSSEC | OUI | Partiel | Populaire mais recommandé pour des projets spéciaux |Riche|
 | PowerDNS  | Gratuit  | DNSSEC | OUI | OUI |  Populaire| Moins riche |
 | Bind9 | Gratuit  | DNSSEC | OUI | OUI | Le plus populaire| Riche |
+
+## Solution Retenue
+Bind9 
+
+* Technologie la plus utilisée dans le monde actuellement contrairement à PowerDNS.
+* Gratuit.
+* On dispose de d'un SOA ou d'un resolveur DNS.
+* Stable.
+* Mature.
