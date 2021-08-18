@@ -1,0 +1,1 @@
+Etant donné que j'ai fait ce projet en seconde session seul, j'ai n'ai pas eu besoin de communiquer avec qui que ce soit. Par contre étant donné la charge de travail supporté par une seule personne, celle ci se faisait d'autant plus lourde.
