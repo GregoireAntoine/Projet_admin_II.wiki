@@ -16,7 +16,7 @@ Sendmail : un serveur de messagerie électronique dont le code source est ouvert
 Apache James : alias Java Apache Mail Enterprise Server ou une variante de celui-ci, est un agent de transfert de messagerie SMTP et POP3 open source et un serveur de nouvelles NNTP écrit entièrement en Java.
 
 |  | Postfix | Sendmail | Apache James|
-| ------------- | ------------- |
+| ------------- | ------------- |------------- |------------- |
 |  Avantages| Orientation sécurité, Facile à configurer, Vitesse de mise en file d'attente élevée  | Portabilité, Flexibilité, Configurabilité | Peu tout faire| Support technique en ligne, Gratuit au début  |
 | Inconvénients  | Personnalisation presque impossible de par sa complexité | Peu de sécurité, est sur le point de mourir |Payant si on veut allez plus loin|
 | Documentation | Excellente| Bonne et complète| Excellente|
