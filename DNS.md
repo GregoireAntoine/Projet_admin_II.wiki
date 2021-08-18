@@ -52,6 +52,19 @@ Internal, public et resolveur.
 
 * `named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS. C'est sur ce fichier ou nous définirons la sécurité, gérer les accès, contrôler les requêtes
 
+### Dans le dossier resolver :
+
+* `named.conf ` : Le fichier principal pour une configuration à l'aide de BIND9. Je pourrais mettre toute ma configuration dans ce seul fichier, mais pour avoir une configuration propre, j'ai préféré juste inclure le fichier qui contient les options de ma configuration, la configuration locale du serveur DNS et notre zone.
+
+* `named.conf.default` : un fichier contenant les zones par défaut forward, reverse, et broadcast. 
+
+* `named.conf ` : Le fichier principal pour une configuration à l'aide de BIND9. Je pourrais mettre toute ma configuration dans ce seul fichier, mais pour avoir une configuration propre, j'ai préféré juste inclure le fichier qui contient les options de ma configuration, la configuration locale du serveur DNS et notre zone.
+
+* `named.conf.local` : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine. Il permet aussi l'ajout ou les suppressions de zones. la zone que ce fichier traite à l'heure actuelle est "woodytoys.internal". `
+
+* `named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS. C'est sur ce fichier ou nous définirons la sécurité, gérer les accès, contrôler les requêtes
+
+
 # Documentation
 # Sécurité
 
