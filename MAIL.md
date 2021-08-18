@@ -38,7 +38,7 @@ Postfix :
 Les fonctionnalités fonctionnelles : 
 * Les fonctionnalités de base sont installés avec l'image docker.
 * Mise en place des adresses : `contact@woodytoys.domaineprojetadmin.ovh`,`b2b@woodytoys.domaineprojetadmin.ovh` et `admin@woodytoys.domaineprojetadmin.ovh`
-* 
+
 # Documentation
  /  
 └── mail  
@@ -58,13 +58,14 @@ None
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 * Regarder en console l'erreur donné. 
 * Vérifier le port pour le courrier entrant et sortant
-* Vérifier la méthode de chiffrement pour le courrier entrant et sortant
+* Vérifier la méthode de chiffrement (STARTTLS) pour le courrier entrant et sortant
 * Vérifier que vous êtes bien en IMAP
+* Sinon allez vérifier dans la configuration global dans le fichier : `mail/mailserver.env`
 
 ### Erreur fréquentes
 Tape de la mauvaise commande lorsque je veux rajouter un utilisateur.
 Je ne suis pas dans le répertoire du projet sur le vps.
-Les courriers recu de ces adresses se trouvent dans les spams
+Les courriers reçu de ces adresses se trouvent dans les spams
 
 # Sécurité
 
