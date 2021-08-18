@@ -66,6 +66,31 @@ Internal, public et resolveur.
 
 
 # Documentation
+### Organisations des configurations
+Les configurations du DNS se trouvent dans le répertoire /etc/bind/ Dont voici la liste des fichiers : 
+
+projet_admin_ii/
+
+    | _ dns/
+	| _ internal /
+                | _ zones/
+                       | _ db.woodytoys.internal
+                | _ named.conf
+                | _ named.conf.local
+                | _ named.conf.option
+        | _ public /
+                | _ zones/
+                       | _ db.woodytoys.domaineprojetadmin.ovh
+                | _ named.conf
+                | _ named.conf.local
+                | _ named.conf.option
+        
+        | _ resolver /
+                | _ named.conf
+                | _ named.conf.default
+                | _ named.conf.local
+                | _ named.conf.option
+
 # Sécurité
 
 
