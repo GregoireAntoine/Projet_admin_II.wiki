@@ -40,4 +40,13 @@ Nginx : NGINX Open Source ou NGINX est un logiciel libre de serveur Web ainsi qu
 ### installer apache2
 
 Image docker : `FROM httpd:2.4`
+
 Commande : `sudo apt-get install apache2`
+
+### Configuration Apache2 : 
+
+### Commande lancement : 
+
+* Démmarer : `sudo systemctl start apache2`
+* Arrêter : `sudo systemctl stop apache2`
+* Recharger : `sudo service apache2 reload`
