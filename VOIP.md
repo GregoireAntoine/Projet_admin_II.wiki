@@ -57,8 +57,31 @@ Chaque groupe/departements est séparés et a donc des numéro différents. Comm
 
 
 ### Etapes de configuration
-
+ * Mettre à jour le systeme
+ * installer l'image ´tiredofit/freepbx´
+ * Modifier ke fichier docker-compose.yml
+ 
 
 # Configuration
+ Voici les fonctionnalités qui fonctionnent : 
+ * appel d'un poste à un autre en interne 
+la redirection d'appel de la secrétaire au directeur ne fonctionne pas car j'ai manqué de temps.
+la boite voicemail ne fonctionne pas car j'ai manqué de temps.
+les numéro pour smartphone ne fonctionne pas car j'ai manqué de temps.
+
 # Documentation
+ * Tout les utilisateurs sont repris dans l'interface de connection ´http://voip.woodytoys.domaineprojetadmin.ovh:81/´
+ * Pour la configuration du server en lui m$eme, il faut se référer au fichier ´dpcker-compose.yml´
+### Plan d'adressage 
+
+|Position|Type|adresse|Boite vocale|
+| ------------- | ------------- | ------------- | ------------- | 
+|Directeur |fixe|200|20099|
+|Secrétaire|softphone|201|20199|
+|Hangar|fixe|400|40099|
+|comptables|fixe|300|30099|
+|comptable1|fixe|301|30199|
+|comptable2|fixe|302|30299|
+|comptableN|fixe|30N|30N99|
+|commerciaux|portable|100|199|
 # Sécurité
