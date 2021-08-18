@@ -34,7 +34,7 @@ La configuration du serveur DNS est divisé en 3 dossiers :
 Internal, public et resolveur.
 
 ### Dans le dossiers Internal : 
-* dossier `zones` contenant le fichier `db.woodytoys.internal` fichier de zone contenant tous les enregistrements nécessaires pour le domaine "domaineprojetadmin.ovh".
+* dossier `zones` contenant le fichier `db.woodytoys.internal` 
 
 * `named.conf ` : Le fichier principal pour une configuration à l'aide de BIND9. Je pourrais mettre toute ma configuration dans ce seul fichier, mais pour avoir une configuration propre, j'ai préféré juste inclure le fichier qui contient les options de ma configuration, la configuration locale du serveur DNS et notre zone.
 
@@ -115,7 +115,29 @@ projet_admin_ii/
 * `resolver/named.conf.local` : Ce fichier contient la configuration locale du serveur DNS, on y déclare les zones associées au domaine.
 * `resolver/named.conf.options` : Ce fichier contient l'ensemble des options de configuration du serveur DNS.
 
+## Maintenance
+### Procédure pour mettre à jour le(s) logiciel(s) serveur
+`systemctl stop named
+apt update
+apt-get install --only-upgrade bind9
+systemctl start named`
 
+### Procédure en cas d'ajout d'un nouvel utilisateur
+None
+### Procédure en cas de départ d'un employé
+None
+### Procédure en cas d'ajout d'une nouvelle page web
+* Se rendre dans le fichier `dns/internal/zones/db.woodytoys.internal` et y rajouter le nom du fichier dans lequel il se trouve ainsi que sont adresse ip
+
+## Troubleshooting
+### Procédures et collecte d'information
+En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
+* Installer l'outils dnsutils :  `apt install dnsutils`
+* Entrer la commande : `dig [domaine]` si il y a n'a pas de réponse c'est que le nom rentrer n'est pas resolvable. Il faut donc vous rendre dans le fichier `db.woodtoys.internal` si c'est dans un nom interne sinon dans `db.woodytoys.domaineprojetadmin.ovh`
+
+### Erreurs fréquentes 
+* oubli du point après les noms dans les fichiers db. ...
+* Mauvaise adresse ip renseignée dans les fichiers db. ...
 # Sécurité
 
 
