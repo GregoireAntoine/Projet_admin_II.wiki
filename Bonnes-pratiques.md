@@ -4,8 +4,7 @@
 4. On effectue des commits réguliers et utiles,
 5. On commente nos configurations de façon à ce qu’ils soient clairs pour n'importe qui qui rentrerait dans le projet,
 6. Tout ce qui fonctionnait avant le commit et le push doit fonctionner après, 
-7. On accorde de l'attention aux détails de finition. Que ce soit au niveau de la mise en forme de configurations, du fonctionnement des différents 
-8. services ou autre,
-9. On n'écrit pas des message de commits trop long,
-10. On fait attention àl'orthographe dans les fichier de configuration mais aussi dans la description des commits,
+7. On accorde de l'attention aux détails de finition. Que ce soit au niveau de la mise en forme de configurations, du fonctionnement des différents  services ou autre,
+8. On n'écrit pas des message de commits trop long,
+9. On fait attention àl'orthographe dans les fichier de configuration mais aussi dans la description des commits,
 
