@@ -32,7 +32,10 @@ Nginx : NGINX Open Source ou NGINX est un logiciel libre de serveur Web ainsi qu
 * Gratuit et facile à installer
 * Facilité de pousser son utilisation 
 
+
+
 ##Configuration
+
 
 ###installer apache2
 
