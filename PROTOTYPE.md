@@ -32,6 +32,13 @@ Je doit tout faire pour le jeudi 19 Aout 10h.
 
  # Documentation
 ## Maintenance du VPS
+### Nouveau utilisateurs
+´sudo adduser utilistauer sudo´
+
+### Mise à jour 
+´apt-get update
+´
+
  [Maintenance DNS](https://github.com/GregoireAntoine/Projet_admin_II/wiki/PROTOTYPE)
 
 [Maintenance mail](https://github.com/GregoireAntoine/Projet_admin_II/wiki/MAIL#configuration)
@@ -41,6 +48,56 @@ Je doit tout faire pour le jeudi 19 Aout 10h.
 [Maintenance Web](https://github.com/GregoireAntoine/Projet_admin_II/wiki/WEB#documentation)
 
 ## Guide de déploiement
+
+### Installer docker-compose
+´sudo curl -L "https://github.com/docker/compose/releases/download/1.29.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose´
+
+### gestion des droits
+´sudo chmod +x /usr/local/bin/docker-compose
+sudo chmod750 /var/run/docker.sock´
+
+### ajout utilisateur 
+´sudo usermod -aG docker monUtilisateur´
+
+### fichier docker compose exemple
+´
+version: "3.9"
+services:
+  dns-dmz:
+    image: "internetsystemsconsortium/bind9:9.16"
+    hostname: "dns"
+    domainname: "woodytoys.domaineprojetadmin.ovh"
+    volumes: 
+      - "./dns/public/named.conf:/etc/bind/named.conf"
+      - "./dns/public/zones/:/etc/bind/zones/"
+      - "./dns/public/named.conf.local:/etc/bind/named.conf.local"
+      - "./dns/public/named.conf.options:/etc/bind/named.conf.options"
+    ports: 
+      - "53:53"
+      - "53:53/udp"
+    networks: 
+      dmz: 
+        ipv4_address: "172.18.3.2"
+ ...
+´
+
+/!\ L'indentation dans se fichier est très importante /!\
+## utilisation fichier docker-compose
+* Avec la commande cd , rendez vous dans le dossier de votre fichier
+* Effectuez la commande "docker-compose up -d" afin de lancer la lecture du fichier
+
+Grâce à la commande ´docker ps -a´ vous pouvez voir les processus docker en marche.
+
+Pour voir les images utilisées taper ´docker images´
+
+## transfert de fichier
+J'ai décidé d'éditer mes fichiers sur un IDE dans ma machine. De les mettre sur git et ensuite de les récupérer sur ma machine distante
+
+1. installer git ´root@host-ubuntu:~# apt-get install git´
+1.2 donner l'accès  ´root@host-ubuntu:~# git config --global user.email "hernantaa@gmail.com"´
+1.3 renseigner la repository et la cloner ´root@newhost-ubuntu:~# git clone https://github.com/hernantaa/git-tutorial.git´
+1.4 en cas de modification sur le repository effecter un ´git pull´ suivis d'un ´docker-compose up -d´ pour relancer avec les nouveaux paramètres.
+2. Commit et push sur mon repository depuis mon pc
 
 
 
