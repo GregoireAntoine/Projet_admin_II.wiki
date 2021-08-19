@@ -152,3 +152,28 @@ J'ai décidé d'éditer mes fichiers sur un IDE dans ma machine. De les mettre s
 
 
 # Sécurité
+
+## Les différents risques : 
+### Brut force
+* L'attaque par force brute est une méthode utilisée en cryptanalyse pour trouver un mot de passe ou une clé. Il s'agit de tester, une à une, toutes les combinaisons possibles. Cette méthode est en général considérée comme la plus simple concevable.
+
+* défence : mot de passe robuste sans mots commun avec des caractères spéciaux.
+           Si possible utiliser une authentification par clé
+### Usurpation d'identité (ou spoofing) 
+* cyberattaque qui se produit lorsqu'un escroc fait semblant d'être une source de confiance pour accéder à des données ou des informations importantes.
+
+* défence : désactiver authentification grâce au mot de passe et utiliser une connexion SSH. 
+
+### Attaque Ddos 
+* Une attaque DDoS vise à rendre un serveur, un service ou une infrastructure indisponible. L'attaque peut prendre différentes formes : une saturation de la bande passante du serveur pour le rendre injoignable, un épuisement des ressources système de la machine, l'empêchant ainsi de répondre au trafic légitime.
+
+* défence : mettre un pare-feux qui contiendra l'attaque.
+
+
+De manière générale il faut aussi veiller à grader tous ces logiciel ainsi que son matériel à jour.
+
+## Contre-mesure 
+* Eviter d'utiliser root qui est une cible de choix car il a accès à tout 
+* Utiliser une connexion SSH entre l'utilisateur et le vps
+* Consulter régulièrement les logs qui vont permettre de savoir si il y a eu des attaques et de quelles types sont ces attaques
+* Mettre en place un fail2ban celui-ci permet d'interdire l'accès à une ip qui aurait tenter des choses frauduleuses durant un temps défini et configurable.
