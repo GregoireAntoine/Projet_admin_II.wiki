@@ -32,6 +32,16 @@ Je doit tout faire pour le jeudi 19 Aout 10h.
 
  # Documentation
 ## Maintenance du VPS
+ [Maintenance DNS](https://github.com/GregoireAntoine/Projet_admin_II/wiki/PROTOTYPE)
+
+[Maintenance mail](https://github.com/GregoireAntoine/Projet_admin_II/wiki/MAIL#configuration)
+
+[Maintenance VoIP](https://github.com/GregoireAntoine/Projet_admin_II/wiki/VOIP#configuration)
+
+[Maintenance Web](https://github.com/GregoireAntoine/Projet_admin_II/wiki/WEB#documentation)
+
 ## Guide de déploiement
+
+
 
 # Sécurité
