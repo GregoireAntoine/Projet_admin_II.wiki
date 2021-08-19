@@ -42,8 +42,8 @@ Les fonctionnalités fonctionnelles :
 # Documentation
  /  
 └── mail  
-    ├── mailserver.env
-Dans le fichier mailserver.env, nous trouvons tous ce qu'il faut afin de parammetrer au mieux notre serveur mail. De plus, au vu de la quantité importante de commentaire dans ce fichier il est aisé de comprendre comment celui-ci fonctionne.
+       ├── mailserver.env
+Dans le fichier mailserver.env, nous trouvons tous ce qu'il faut afin de paramétrer au mieux notre serveur mail. De plus, au vu de la quantité importante de commentaire dans ce fichier il est aisé de comprendre comment celui-ci fonctionne.
 
 ### Procédure pour mettre à jour le(s) logiciel(s) serveur
 ` sudo apt-get update`
