@@ -93,7 +93,7 @@ Pour voir les images utilisées taper ´docker images´
 ## transfert de fichier
 J'ai décidé d'éditer mes fichiers sur un IDE dans ma machine. De les mettre sur git et ensuite de les récupérer sur ma machine distante
 
-1. installer git ´root@host-ubuntu:~# apt-get install git´
+1. installer git ´sudo apt-get install git´
 1.2 donner l'accès  ´root@host-ubuntu:~# git config --global user.email "hernantaa@gmail.com"´
 1.3 renseigner la repository et la cloner ´root@newhost-ubuntu:~# git clone https://github.com/hernantaa/git-tutorial.git´
 1.4 en cas de modification sur le repository effecter un ´git pull´ suivis d'un ´docker-compose up -d´ pour relancer avec les nouveaux paramètres.
