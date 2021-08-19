@@ -32,6 +32,52 @@ Je doit tout faire pour le jeudi 19 Aout 10h.
 
  # Documentation
 ## Maintenance du VPS
+###  Architecture des fichiers 
+projet_admin_ii/
+	| _ config/
+                | _ check-for-changes.sh.lock
+                | _ dovecot-quotas.cf
+	        | _ postfix-accounts.cf
+                | _ postfix-aliases.cf
+
+        | _ database/
+                | _ db-internal.sql
+                      
+        | _ dns/
+                | _ internal/
+                       | _ zones/
+                             | _ db.woodytoys.internal
+                       | _ named.conf
+                       | _ named.conf.local
+                       | _ named.conf.options
+                | _ public/
+                       | _ zones/
+                             | _ db.woodytoys.domaineprojetadmin.ovh
+                       | _ named.conf
+                       | _ named.conf.local
+                       | _ named.conf.options
+                | _ resolver/
+                       | _ named.conf
+                       | _ named.conf.default_zones
+                       | _ named.conf.local
+                       | _ named.conf.options
+        | _ mail/
+                | _ mailserver.env
+        | _ voip/
+        | _ web/
+                | _ conf\sites-available/
+                       | _ 000-default.conf
+                       | _ b2b.woodytoys.domaineprojetadmin.ovh.conf
+                       | _ default-ssl.conf
+                       | _ woodytoys.domaineprojetadmin.ovh.conf
+                | _ www/
+                       | _ b2b/
+                               | _ index.php
+                       | _ index.html
+                | _ dockerfile
+        | _ docker-compose.yml
+
+                       
 ### Nouveau utilisateurs
 ´sudo adduser utilistauer sudo´
 
