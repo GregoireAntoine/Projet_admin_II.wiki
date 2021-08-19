@@ -62,7 +62,18 @@ Commande : `sudo apt-get install apache2`
 * La base de donnée est configuré dans l'intranet.
 
 # Documentation 
+## maintenance
+### Procédure pour mettre à jour les logiciel serveurs
+  * update le system ´sudo apt update´
 
+ * update apache2 ´sudo add-apt-repository ppa:ondrej/apache2´
+
+  *relancer apache ´sudo systemctl restart apache2´
+
+### Procédure d'ajout d'une nouvelle page web
+ 1. La rajouter dans le fichier www
+ 2. La renseigner dans les fichiers internal/named.conf.options (et) public/named.conf.options
+ 3.  allez dans web/conf\site-available et y créer un fichier ´domaine_de_la_pageweb.conf´ et y renseigner les bonnes informations de VirtualHost
 ## Organisation
 
 ### Organisations des configurations
