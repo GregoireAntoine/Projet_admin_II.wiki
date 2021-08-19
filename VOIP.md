@@ -59,7 +59,7 @@ Chaque groupe/departements est séparés et a donc des numéro différents. Comm
 ### Etapes de configuration
  * Mettre à jour le systeme
  * installer l'image ´tiredofit/freepbx´
- * Modifier ke fichier docker-compose.yml
+ * Modifier le fichier ´docker-compose.yml´
  
 
 # Configuration
@@ -71,7 +71,7 @@ les numéro pour smartphone ne fonctionne pas car j'ai manqué de temps.
 
 # Documentation
  * Tout les utilisateurs sont repris dans l'interface de connection ´http://voip.woodytoys.domaineprojetadmin.ovh:81/´
- * Pour la configuration du server en lui m$eme, il faut se référer au fichier ´dpcker-compose.yml´
+ * Pour la configuration du server en lui même, il faut se référer au fichier ´docker-compose.yml´
 ### Plan d'adressage 
 
 |Position|Type|adresse|Boite vocale|
